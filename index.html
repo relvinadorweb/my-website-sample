@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relvin Symon Ador | Portfolio & Introduction</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">RSA<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#details">Details</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1>Relvin Symon Ador</h1>
+        <p class="subtitle">18-year-old aspiring web developer &amp; creator building clean, responsive, and user-friendly digital experiences.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="#details" class="btn btn-secondary">View Details</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="card about-card">
+          <p>
+            Welcome to my personal landing page! My name is <strong>Relvin Symon Ador</strong>, and I am <strong>18 years old</strong>. 
+            I am passionate about web technologies, problem-solving, and learning how modern websites are built from the ground up using HTML, CSS, and JavaScript.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Personal Information</h2>
+        <div class="info-grid">
+          <div class="card info-item">
+            <span class="label">Full Name</span>
+            <p class="value">Relvin Symon Ador</p>
+          </div>
+          <div class="card info-item">
+            <span class="label">Age</span>
+            <p class="value">18 Years Old</p>
+          </div>
+          <div class="card info-item">
+            <span class="label">Email Address</span>
+            <p class="value" id="email-text">relvinador.web@gmail.com</p>
+            <button class="copy-btn" data-copy="relvinador.web@gmail.com">Copy Email</button>
+          </div>
+          <div class="card info-item">
+            <span class="label">Phone Number</span>
+            <p class="value" id="phone-text">09458174893</p>
+            <button class="copy-btn" data-copy="09458174893">Copy Number</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="card contact-card">
+          <p>Feel free to reach out directly via email or phone, or send a quick message below.</p>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" rows="4" placeholder="Write your message for Relvin..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+          <div id="form-feedback" class="feedback hidden"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Relvin Symon Ador. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
