@@ -281,6 +281,11 @@ body {
   font-weight: 500;
 }
 
+.feedback.feedback-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
 .hidden {
   display: none;
 }

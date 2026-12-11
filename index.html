@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Relvin Symon Ador | Portfolio & Introduction</title>
+  <title>Relvin Symon Ador | Portfolio &amp; Introduction</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -60,12 +60,12 @@
           <div class="card info-item">
             <span class="label">Email Address</span>
             <p class="value" id="email-text">relvinador.web@gmail.com</p>
-            <button class="copy-btn" data-copy="relvinador.web@gmail.com">Copy Email</button>
+            <button type="button" class="copy-btn" data-copy="relvinador.web@gmail.com">Copy Email</button>
           </div>
           <div class="card info-item">
             <span class="label">Phone Number</span>
             <p class="value" id="phone-text">09458174893</p>
-            <button class="copy-btn" data-copy="09458174893">Copy Number</button>
+            <button type="button" class="copy-btn" data-copy="09458174893">Copy Number</button>
           </div>
         </div>
       </div>
@@ -76,18 +76,25 @@
         <h2 class="section-title">Contact Me</h2>
         <div class="card contact-card">
           <p>Feel free to reach out directly via email or phone, or send a quick message below.</p>
-          <form id="contact-form">
+          <form id="contact-form" action="https://formsubmit.co/ajax/relvinador.web@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New message from Relvin Symon Ador portfolio">
+            <input type="hidden" name="_captcha" value="false">
+
             <div class="form-group">
               <label for="sender-name">Your Name</label>
-              <input type="text" id="sender-name" placeholder="Enter your name" required>
+              <input type="text" id="sender-name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email (optional)</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@example.com">
             </div>
             <div class="form-group">
               <label for="sender-message">Message</label>
-              <textarea id="sender-message" rows="4" placeholder="Write your message for Relvin..." required></textarea>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Write your message for Relvin..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="submit" id="submit-btn" class="btn btn-primary">Send Message</button>
           </form>
-          <div id="form-feedback" class="feedback hidden"></div>
+          <div id="form-feedback" class="feedback hidden" role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>
